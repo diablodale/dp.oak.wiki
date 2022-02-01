@@ -6,6 +6,8 @@ dp.oak is a plugin for the [Cycling '74 Max](https://cycling74.com/) developme
 
 * [Cycling74 Max requirements](https://cycling74.com/products/max)
 * Windows 10 April 2018 (Version 1803, OS Build 17134) release (64-bit) or newer
+* [OAK Sensor hardware requirements](https://docs.luxonis.com/projects/hardware/en/latest/index.html)
+  vary based on the specific sensor you use.
 
 The Luxonis OAK sensor does not have a shared driver that all applications use. It instead
 has all the needed files in the same folder as the plugin. I have split
@@ -88,3 +90,13 @@ Existing patches may work with only a change of the object name to (dp.oak).
 Please use the dp.kinect2 [documentation and tutorials](https://github.com/diablodale/dp.kinect2/wiki)
 while I update them for dp.oak. Most of the technical usage and data formats are the same.
 
+### Known Issues
+
+* Each time you start Max, the first time you start dp.oak may have extra lag/latency on
+  the depth and color cameras. Stopping and restarting dp.oak often removes the lag. The
+  cause of this is yet unknown.
+* Luxonis SDK does not support non-ascii paths or filenames. If you encounter problems
+  related to this, the only workaround is to make them only ascii.
+  <https://github.com/luxonis/depthai-core/issues/352>
+* Luxonis SDK is not reliable if it is run continuously more than 1.1 years.
+  <https://github.com/luxonis/depthai-core/issues/354>
