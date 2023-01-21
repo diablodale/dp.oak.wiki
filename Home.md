@@ -113,10 +113,9 @@ dp.oak will use your default OpenCL device when you enable OpenCL.
 
 ### Documentation
 
-Existing patches may work with only a change of the object name to (dp.oak).
+<https://docs.hidale.com> has the new features. Some features are still being migrated from the good [dp.kinect2 documentation](https://github.com/diablodale/dp.kinect2/wiki#reference-documentation). Please use both until the migration is complete.
 
-Please use the dp.kinect2 [documentation and tutorials](https://github.com/diablodale/dp.kinect2/wiki)
-while I update them for dp.oak. Most of the technical usage and data formats are the same.
+Existing patches may work with only a change of the object name to (dp.oak).
 
 ### Known Issues
 
